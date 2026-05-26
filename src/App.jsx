@@ -128,7 +128,7 @@ function App() {
       // aguarda propagação CDN
       await new Promise(
         resolve =>
-          setTimeout(resolve, 5000)
+          setTimeout(resolve, 10000)
       )
 
       // =========================
